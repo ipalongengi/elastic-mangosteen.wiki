@@ -1,5 +1,7 @@
-We'd like to test your practical object-oriented programming skills with Python/MySQL/MongoDB/ElasticSearch. 
-As a test, we would want you to develop a basic web application using Flask framework with Jinja2 templating. 
+# Project Description
+
+The following are the technologies that are going to be used in this project: Python/MySQL/MongoDB/ElasticSearch. 
+In addition, the web framework that will be used is Flask framework with Jinja2 templating. 
 
 The basic features needed for the flask app are: 
 
@@ -13,8 +15,3 @@ Display search results from Elastic Search with pagination when a keyword search
 When a user clicks on any item from the search results a new tab should be opened to display the item details from MongoDB 
 
 Bonus: Usage of ODMs for Elastic Search and MongoDB. (elasticsearch-dsl for ES and MongoEngine for MongoDB), Write scrapers to dump the data in MongoDB and ES 
-
-You can host the test app on any free hosting service (Eg. Heroku) and send a link to the app with source code by email. 
-
-Please send the completed app by Tuesday, 3/6/2018. 
-Please let me know if you have any questions
